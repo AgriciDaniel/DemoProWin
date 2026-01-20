@@ -1,2 +1,7 @@
 node_modules/
 .DS_Store
+.tmp/
+credentials.json
+.env
+__pycache__/
+*.pyc
