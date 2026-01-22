@@ -1,2 +1,9 @@
 node_modules/
 .DS_Store
+
+# Architecture specific ignores
+.tmp/
+.env
+credentials.json
+__pycache__/
+*.pyc
